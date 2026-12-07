@@ -3,6 +3,8 @@ import { createAuth } from './auth.mjs'
 import { openDatabase } from './db.mjs'
 import { createEvents } from './events.mjs'
 import { createRouter, json, serve } from './http.mjs'
+import { registerOrganizerRoutes } from './organizer.mjs'
+import { registerPartnerRoutes } from './partner.mjs'
 import { createPurchases } from './purchases.mjs'
 import { errorPage } from './view.mjs'
 
@@ -15,6 +17,8 @@ auth.seed()
 auth.registerRoutes(router)
 events.registerRoutes(router)
 purchases.registerRoutes(router)
+registerOrganizerRoutes(router, { db, events })
+registerPartnerRoutes(router, { events, purchases, key: process.env.CATRACA_PARTNER_KEY ?? 'catraca-demo-partner-2026' })
 const styles = readFileSync(new URL('./style.css', import.meta.url), 'utf8')
 router.add('GET', '/health', () => json({ status: 'ok' }))
 router.add('GET', '/assets/style.css', () => new Response(styles, {
