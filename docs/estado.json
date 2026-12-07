@@ -1,0 +1,9 @@
+{
+  "features": [
+    {"id":"F01","status":"em_execucao","relatorio":null},
+    {"id":"F02","status":"em_execucao","relatorio":null},
+    {"id":"F03","status":"planejada","relatorio":null},
+    {"id":"F04","status":"planejada","relatorio":null},
+    {"id":"F05","status":"planejada","relatorio":null}
+  ]
+}
