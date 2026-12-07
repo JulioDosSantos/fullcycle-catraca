@@ -1,0 +1,10 @@
+R01/R02: rascunho oculto, data passada rejeitada e publicação nos dois canais
+R06/R08/R09: cadastro e compra UI, pendente → confirmado em até 5 s, código no histórico
+R05/R07/R08: pendente bloqueou vaga, 409 e esgotado na vitrine; recusa lenta liberou assento
+R03/R10/R12: lotação editada, receita histórica de R$ 350,00 e check-in sem duplicar
+R13: proprietário, organizador B, visitante e participantes isolados por URL e histórico
+R11/R12: cancelamento bloqueou compra, cancelou pendente, estornou confirmado e zerou painel
+R07: rodada 1 teve 5 HTTP 202 e 25 HTTP 409
+R07: rodada 2 teve 5 HTTP 202 e 25 HTTP 409
+API: chave, campos, tipos e precedência dos erros conferidos
+R11: ambos estados preservados depois da janela do gateway lento

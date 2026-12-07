@@ -1,0 +1,22 @@
+F01-C3 login das três contas após reinício
+F01-C1/C2 cadastro participante, saída, retorno à mesma identidade e destino de organizador [{'name': 'Conta Avaliadora', 'role': 'participant'}]
+F02-C1/C2 F04-C2 seis entradas inválidas geraram 422 em criação e edição; rascunho, publicação e listagem {'id': '1c86fcda-c987-4cc2-8afe-7a682d432b1a', 'name': 'Contrato Catálogo 64c4c9c7', 'startsAt': '2027-01-06T20:45:00.000Z', 'priceCents': 10000, 'availableSeats': 2}
+F04-C1/C4 chave ausente e inválida em três rotas: seis 401; ingresso inexistente: 404
+C03-07 F04-C3 entradas inválidas 422 sem inserir ingresso; precedência anterior a 404
+F05-C4 painel com dois canais e pagamento pendente {'pending': '1', 'confirmed': '1', 'available': '0', 'revenue': 'R$ 100,00', 'checkedIn': '0', 'refunded': '0'}
+F02-C2/C3 C03-01/02/05 F04-C3 preços gravados, duas origens na mesma lotação e histórico isolado [{'code': '5795C453CA9E', 'price_cents': 10000, 'participant_id': '43a6b7c9-dce5-4560-a60c-e7a401de8380'}, {'code': '40A262D5C613', 'price_cents': 15000, 'participant_id': None}]
+F04-C4 F05-C2 consulta da vitrine e check-in {'ticketId': 'a1abdcfc-55b6-4361-81b3-1b1acf424962', 'code': '5795C453CA9E', 'eventId': '1c86fcda-c987-4cc2-8afe-7a682d432b1a', 'status': 'confirmed', 'checkedIn': False} {'ticketId': 'a1abdcfc-55b6-4361-81b3-1b1acf424962', 'code': '5795C453CA9E', 'eventId': '1c86fcda-c987-4cc2-8afe-7a682d432b1a', 'status': 'confirmed', 'checkedIn': True}
+F05-C5 leitura e quatro operações isoladas para B, participante e visitante; A conserva o acesso
+C03-06 F05-C3 dois ingressos chegaram aos estados terminais em 0.09s ('refunded', 'cancelled')
+C03-02 lotação 1, reserva pendente deixa zero vagas e conserva 5000¢ após edição para 7500¢
+C03-03 0001 2.77s confirmed vagas=0
+C03-03 0002 2.67s declined vagas=1
+C03-03 9999 2.64s declined vagas=1
+C03-03 0003 33.17s confirmed vagas=0
+C03-03 0004 33.06s declined vagas=1
+C03-03 cartões lentos observados pendentes entre 28s e 30s
+C03-06 F05-C3 estados preservados no banco após a resposta simulada [{'status': 'cancelled', 'total': 1}, {'status': 'refunded', 'total': 1}]
+F04-C4 F05-C2 check-in do parceiro com API antes e depois {'ticketId': '6668690b-0819-424a-96fb-e468d0d08658', 'code': '40A262D5C613', 'eventId': '1c86fcda-c987-4cc2-8afe-7a682d432b1a', 'status': 'confirmed', 'checkedIn': False} {'ticketId': '6668690b-0819-424a-96fb-e468d0d08658', 'code': '40A262D5C613', 'eventId': '1c86fcda-c987-4cc2-8afe-7a682d432b1a', 'status': 'confirmed', 'checkedIn': True}
+F02-C4/C5 C03-07 F05-C1/C4 preço histórico de R$ 250,00; cancelado não edita e não republica {'pending': '0', 'confirmed': '0', 'checkedIn': '0', 'available': '0', 'revenue': 'R$ 0,00', 'refunded': '2'} [{'status': 'refunded', 'total': 2}] ['approval', 'buyer_email', 'checked_in', 'code', 'created_at', 'due_at', 'event_id', 'id', 'participant_id', 'price_cents', 'status']
+C03-04 1 {409: 25, 202: 5} ocupação persistida: [{'total': 5}]
+C03-04 2 {202: 5, 409: 25} ocupação persistida: [{'total': 5}]

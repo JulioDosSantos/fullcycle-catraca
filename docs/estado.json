@@ -1,9 +1,29 @@
 {
   "features": [
-    {"id":"F01","status":"em_execucao","relatorio":null},
-    {"id":"F02","status":"em_execucao","relatorio":null},
-    {"id":"F03","status":"planejada","relatorio":null},
-    {"id":"F04","status":"planejada","relatorio":null},
-    {"id":"F05","status":"planejada","relatorio":null}
+    {
+      "id": "F01",
+      "status": "concluida",
+      "relatorio": "docs/feats/F01/F01-avaliacao-2026-12-07-3fb19d7.md"
+    },
+    {
+      "id": "F02",
+      "status": "concluida",
+      "relatorio": "docs/feats/F02/F02-avaliacao-2026-12-07-3fb19d7.md"
+    },
+    {
+      "id": "F03",
+      "status": "concluida",
+      "relatorio": "docs/feats/F03/F03-avaliacao-2026-12-07-3fb19d7.md"
+    },
+    {
+      "id": "F04",
+      "status": "concluida",
+      "relatorio": "docs/feats/F04/F04-avaliacao-2026-12-07-3fb19d7.md"
+    },
+    {
+      "id": "F05",
+      "status": "concluida",
+      "relatorio": "docs/feats/F05/F05-avaliacao-2026-12-07-3fb19d7.md"
+    }
   ]
 }

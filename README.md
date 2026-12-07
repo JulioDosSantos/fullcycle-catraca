@@ -40,6 +40,7 @@ Use `X-Api-Key: catraca-demo-partner-2026` na API. Essa chave é exclusiva do am
 - [F04 · Parceiros](docs/feats/F04)
 - [F05 · Operação do evento](docs/feats/F05)
 - [Estado das features e última avaliação de cada uma](docs/estado.json)
+- [Roteiros e evidências da avaliação](docs/evidencias/)
 - [Instruções para agentes](AGENTS.md)
 
 ## Decisões
