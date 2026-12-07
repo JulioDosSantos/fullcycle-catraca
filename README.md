@@ -43,6 +43,15 @@ Use `X-Api-Key: catraca-demo-partner-2026` na API. Essa chave é exclusiva do am
 - [Roteiros e evidências da avaliação](docs/evidencias/)
 - [Instruções para agentes](AGENTS.md)
 
+### PRs da wave paralela
+
+| Feature | PR integrado | Primeiro commit | Último commit |
+| --- | --- | --- | --- |
+| F01 · Identidade | [PR #1](https://github.com/JulioDosSantos/fullcycle-catraca/pull/1) | `96da582`, 11:54:08 | `03c898e`, 11:59:34 |
+| F02 · Catálogo | [PR #2](https://github.com/JulioDosSantos/fullcycle-catraca/pull/2) | `c08f537`, 11:55:49 | `ea42690`, 11:58:34 |
+
+Os horários acima são de 07/12/2026, em Brasília. As duas features foram desenvolvidas simultaneamente em worktrees separadas e integradas à `main` por PR.
+
 ## Decisões
 
 - Node.js 24 serve o HTML e a API com SQLite persistido em volume. Um processo atende as requisições e processa as respostas de pagamento. O Docker torna o ambiente reproduzível sem instalação de bibliotecas externas.
