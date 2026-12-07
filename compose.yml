@@ -1,0 +1,17 @@
+services:
+  catraca:
+    build: .
+    environment:
+      CATRACA_PORT: 3000
+      CATRACA_DB: /home/node/.data/catraca.sqlite
+    ports:
+      - "127.0.0.1:${CATRACA_HOST_PORT:-3011}:3000"
+    volumes:
+      - catraca-data:/home/node/.data
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r=>{if(!r.ok)process.exitCode=1}).catch(()=>{process.exitCode=1})"]
+      interval: 1s
+      timeout: 5s
+      retries: 20
+volumes:
+  catraca-data:
