@@ -25,7 +25,7 @@ h2 { font-size: 1.4rem; margin: 0 0 .65rem; }
 p { line-height: 1.5; }
 .hero, .panel, .card { background: white; padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--border); border-radius: 1rem; margin-bottom: 1.1rem; }
 .hero { background: #e5eedc; padding-block: 2.5rem; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+.grid, .event-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
 .card { margin: 0; }
 form { margin: 1rem 0 0; }
 fieldset { padding: 0; border: 0; }
