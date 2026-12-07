@@ -3,6 +3,7 @@ services:
     build: .
     environment:
       CATRACA_PORT: 3000
+      CATRACA_BIND: 0.0.0.0
       CATRACA_DB: /home/node/.data/catraca.sqlite
     ports:
       - "127.0.0.1:${CATRACA_HOST_PORT:-3011}:3000"

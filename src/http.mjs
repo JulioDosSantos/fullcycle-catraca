@@ -82,7 +82,7 @@ export function serve(router, authenticate, errorPage) {
         ? json({ error: known ? error.code : 'internal_error' }, status)
         : errorPage(user, known ? error.message : 'Ocorreu um erro ao carregar esta página', status)
     }
-    res.writeHead(response.status, response.headers)
+    res.writeHead(response.status, Object.fromEntries(response.headers))
     res.end(Buffer.from(await response.arrayBuffer()))
   })
 }
